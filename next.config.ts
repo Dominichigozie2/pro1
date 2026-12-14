@@ -9,6 +9,9 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   serverExternalPackages: ["@libsql/client", "@prisma/adapter-libsql"],
+  outputFileTracingIncludes: {
+    "/**": ["./prisma/seed.db"],
+  },
   images: {
     formats: ["image/avif", "image/webp"],
     dangerouslyAllowSVG: true,
